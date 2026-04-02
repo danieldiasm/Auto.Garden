@@ -1,0 +1,95 @@
+# -------------------------
+# Node.js / Backend
+# -------------------------
+
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+.cache/
+.tmp/
+
+# PM2 process files
+.pids/
+*.pid
+*.seed
+*.pid.lock
+
+# -------------------------
+# Frontend (React/Vite/etc.)
+# -------------------------
+
+# Dependencies
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Cache
+frontend/.vite/
+frontend/.cache/
+
+# -------------------------
+# Python / MicroPython
+# -------------------------
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Bytecode on MicroPython boards
+*.mpy
+
+# Virtual environments (if you ever use them)
+venv/
+.env/
+
+# -------------------------
+# OS / Editor junk
+# -------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# VSCode
+.vscode/
+.history/
+
+# JetBrains
+.idea/
+
+# -------------------------
+# Project-specific
+# -------------------------
+
+# Logs or data you may generate later
+data/
+logs/
+tmp/
