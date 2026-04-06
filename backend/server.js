@@ -1,15 +1,15 @@
 const express = require('express');
 const cors = require('cors');
 
-const soilRoutes = require('./routes/soil');
-const pumpRoutes = require('./routes/pump');
+const devicesRoutes = require('./routes/devices');
+
 
 const app = express();
 app.use(cors());
 app.use(express.json());
 
-app.use('/soil', soilRoutes);
-app.use('/pump', pumpRoutes);
+app.use('/devices', devicesRoutes);
+
 
 const srvPort = 8080;
 
